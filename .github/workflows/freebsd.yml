@@ -47,7 +47,7 @@ jobs:
     steps:
     - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8  # v5.0.0
 
-    - uses: vmactions/freebsd-vm@487ce35b96fae3e60d45b521735f5aa436ecfade  # v1.2.4
+    - uses: vmactions/freebsd-vm@1885b78bae4c4c4b331b4b0461d23cc14cc72387  # v1.2.9
       with:
         release: "15.0"
         usesh: true
